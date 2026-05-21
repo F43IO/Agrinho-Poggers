@@ -1,9 +1,15 @@
 RELATÓRIO TÉCNICO DE DESENVOLVIMENTO PROJETO: Plataforma Web Agro Forte 
+
 AUTOR: Fábio Antonio Velasco Macedo
+
 Instituição de ensino: Colégio Estadual Carlos Gomes em Tempo Integral
+
 Professor(a): Luis Antonio Rosa Faganeli
+
 Pensamento Computacional 1 - Educação Digital
+
 DATA: 21 de maio de 2026
+
  O presente relatório expõe os aspectos técnicos, estruturais e estéticos que nortearam o desenvolvimento da interface web da iniciativa Agro Forte. O projeto consiste no planejamento e na implementação de uma plataforma digital voltada ao setor do agronegócio tecnológico e sustentável (Tech-Agro). 
 O escopo do desenvolvimento abrangeu a criação da arquitetura estrutural em HTML5 e a concepção da identidade visual integrada por meio de uma folha de estilo externa em CSS3. O objetivo principal foi alinhar a robustez corporativa exigida pelo setor à modernidade ecológica, garantindo usabilidade, responsividade e semântica adequada. 
 A estruturação dos documentos seguiu os padrões recomendados pelo consórcio W3C, priorizando o uso de tags semânticas para otimizar a acessibilidade e a indexação por motores de busca (SEO). Desenvolvi o topo da página principal utilizando a tag header.
